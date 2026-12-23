@@ -1,0 +1,3 @@
+# قرارداد
+SearchScope: Concept, Topic, Domain, CrossDomain, Broad. ScopeDecision: Search, Expand, Complete, InsufficientEvidence, BudgetExhausted.
+DNA: routing_id, request_id, snapshot_id, concept_ids, required_domain_ids, candidate_domain_ids, searched_domain_ids, remaining_domain_ids, search_scope, expansion_count, coverage_status, retrieval_cost_us, policy_version, validation_status. توسعه Retrieval/Execution Plan DNA؛ بدون DB مستقل. Scope همراه شناسه حوزه، نسخه، صلاحیت و نیازمندی علمی.

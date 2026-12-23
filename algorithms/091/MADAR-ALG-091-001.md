@@ -1,0 +1,5 @@
+# MADAR-ALG-091-001 — Hierarchical Knowledge Routing
+Load active snapshot; resolve requirements; identify concept IDs; load concept-domain relations; identify mandatory domains and cross-domain dependencies; score S(d)=w1 I(d)+w2 C(d)+w3 R(d)+w4 H(d); rank eligible domains; select scope; register route. Historical success cannot exclude novel domains.
+توابع: [resolve_knowledge_domains](../../functions/091/MADAR-FN-091-001.md)، [load_domain_relationships](../../functions/091/MADAR-FN-091-002.md)، [identify_required_domains](../../functions/091/MADAR-FN-091-003.md)، [score_domain_relevance](../../functions/091/MADAR-FN-091-004.md)، [select_initial_scope](../../functions/091/MADAR-FN-091-005.md)، [rank_candidate_domains](../../functions/091/MADAR-FN-091-008.md)
+قوانین: [KRR-001](../../rules/091/KRR-001.md)، [KRR-002](../../rules/091/KRR-002.md)، [KRR-003](../../rules/091/KRR-003.md)، [KRR-009](../../rules/091/KRR-009.md)، [KRR-010](../../rules/091/KRR-010.md)
+[معماری](../../architecture/MADAR-ARCH-091.md) | [ساختار](../../project_structure/091/structure.md)

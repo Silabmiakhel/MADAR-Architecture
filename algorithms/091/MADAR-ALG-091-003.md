@@ -1,0 +1,5 @@
+# MADAR-ALG-091-003 — Safe Search Space Pruning
+Hard pruning only authorization, invalid or incompatible versions; soft pruning reversible. Inverted index, bitmap intersection, metadata filtering, top-k, bounded graph traversal, WAND/Block-Max WAND with valid score bounds, adaptive ANN. Top-k preservation is not scientific sufficiency.
+توابع: [build_index_filter](../../functions/091/MADAR-FN-091-006.md)، [intersect_candidate_sets](../../functions/091/MADAR-FN-091-007.md)، [rank_candidate_domains](../../functions/091/MADAR-FN-091-008.md)، [validate_search_scope](../../functions/091/MADAR-FN-091-014.md)، [fallback_to_broad_search](../../functions/091/MADAR-FN-091-015.md)
+قوانین: [KRR-002](../../rules/091/KRR-002.md)، [KRR-004](../../rules/091/KRR-004.md)، [KRR-006](../../rules/091/KRR-006.md)، [KRR-007](../../rules/091/KRR-007.md)، [KRR-008](../../rules/091/KRR-008.md)، [KRR-011](../../rules/091/KRR-011.md)، [KRR-017](../../rules/091/KRR-017.md)، [KRR-019](../../rules/091/KRR-019.md)، [KRR-020](../../rules/091/KRR-020.md)
+[معماری](../../architecture/MADAR-ARCH-091.md) | [ساختار](../../project_structure/091/structure.md)

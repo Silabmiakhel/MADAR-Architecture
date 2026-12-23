@@ -1,0 +1,5 @@
+# MADAR-ALG-091-004 — Marginal Retrieval Benefit Estimation
+MB(d)=estimated incremental coverage/(epsilon+estimated cost), epsilon positive. Prioritize additional search; mandatory evidence overrides score. Example 25 coverage units /20ms =1.25 approximately.
+توابع: [estimate_marginal_benefit](../../functions/091/MADAR-FN-091-011.md)، [expand_search_scope](../../functions/091/MADAR-FN-091-012.md)، [record_routing_metrics](../../functions/091/MADAR-FN-091-016.md)، [register_routing_experience](../../functions/091/MADAR-FN-091-017.md)
+قوانین: [KRR-004](../../rules/091/KRR-004.md)، [KRR-005](../../rules/091/KRR-005.md)، [KRR-010](../../rules/091/KRR-010.md)، [KRR-012](../../rules/091/KRR-012.md)، [KRR-013](../../rules/091/KRR-013.md)، [KRR-015](../../rules/091/KRR-015.md)، [KRR-016](../../rules/091/KRR-016.md)، [KRR-018](../../rules/091/KRR-018.md)
+[معماری](../../architecture/MADAR-ARCH-091.md) | [ساختار](../../project_structure/091/structure.md)
