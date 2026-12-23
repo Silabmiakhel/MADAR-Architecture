@@ -1,0 +1,5 @@
+# MADAR-ALG-094-004 — Evidence Conflict Graph
+Register typed relations in existing graph with evidence, conditions, version and validation. Support not automatically transitive.
+توابع: [classify_conflict](../../functions/094/MADAR-FN-094-010.md)، [register_evidence_relation](../../functions/094/MADAR-FN-094-013.md)، [validate_conflict_resolution](../../functions/094/MADAR-FN-094-017.md)
+قوانین: [SCR-005](../../rules/094/SCR-005.md)، [SCR-006](../../rules/094/SCR-006.md)، [SCR-008](../../rules/094/SCR-008.md)، [SCR-010](../../rules/094/SCR-010.md)، [SCR-011](../../rules/094/SCR-011.md)، [SCR-012](../../rules/094/SCR-012.md)، [SCR-014](../../rules/094/SCR-014.md)، [SCR-015](../../rules/094/SCR-015.md)، [SCR-020](../../rules/094/SCR-020.md)، [SCR-021](../../rules/094/SCR-021.md)
+[ساختار](../../project_structure/094/structure.md)

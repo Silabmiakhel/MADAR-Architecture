@@ -1,0 +1,5 @@
+# MADAR-ALG-094-006 — Incremental Consistency Maintenance
+On knowledge changes identify affected claims, relations, answers and skills; invalidate incompatible certificates before release; schedule revalidation using 063/073/084; conservative scope when impact unknown.
+توابع: [identify_affected_claims](../../functions/094/MADAR-FN-094-014.md)، [invalidate_conflict_certificate](../../functions/094/MADAR-FN-094-015.md)، [schedule_revalidation](../../functions/094/MADAR-FN-094-016.md)، [validate_conflict_resolution](../../functions/094/MADAR-FN-094-017.md)
+قوانین: [SCR-008](../../rules/094/SCR-008.md)، [SCR-010](../../rules/094/SCR-010.md)، [SCR-011](../../rules/094/SCR-011.md)، [SCR-012](../../rules/094/SCR-012.md)، [SCR-016](../../rules/094/SCR-016.md)، [SCR-017](../../rules/094/SCR-017.md)، [SCR-021](../../rules/094/SCR-021.md)
+[ساختار](../../project_structure/094/structure.md)

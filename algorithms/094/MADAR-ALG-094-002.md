@@ -1,0 +1,5 @@
+# MADAR-ALG-094-002 — Contextual Claim Compatibility
+Compare concept, subject, conditions, exceptions, time/scope, scientific viewpoint, modality and attribution. Deterministic structured comparisons first; unknown conditions cannot establish contradiction.
+توابع: [normalize_claim](../../functions/094/MADAR-FN-094-001.md)، [compare_claim_subjects](../../functions/094/MADAR-FN-094-004.md)، [compare_conditions](../../functions/094/MADAR-FN-094-005.md)، [compare_exceptions](../../functions/094/MADAR-FN-094-006.md)، [compare_temporal_scope](../../functions/094/MADAR-FN-094-007.md)، [compare_scientific_views](../../functions/094/MADAR-FN-094-008.md)
+قوانین: [SCR-001](../../rules/094/SCR-001.md)، [SCR-002](../../rules/094/SCR-002.md)، [SCR-003](../../rules/094/SCR-003.md)، [SCR-005](../../rules/094/SCR-005.md)، [SCR-006](../../rules/094/SCR-006.md)، [SCR-007](../../rules/094/SCR-007.md)
+[ساختار](../../project_structure/094/structure.md)

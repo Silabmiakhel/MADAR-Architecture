@@ -1,0 +1,4 @@
+# قرارداد
+ClaimRelation: Supports, Complements, Equivalent, DifferentConditions, DifferentTemporalScope, DifferentDefinition, DifferentScientificView, Exception, DifferentAttribution, Contradiction, Unresolved, InsufficientEvidence. ResolutionStatus: Compatible, ConditionallyCompatible, ValidDisagreement, Resolved, RequiresMoreEvidence, Unresolved.
+Claim Signature: subject,predicate,object,conditions,exceptions,time,scientific view,source,modality. Preserve original evidence.
+DNA: relation_id,claim_a_id,claim_b_id,concept_ids,relation_type,condition_refs,exception_refs,evidence_refs,scientific_view_refs,snapshot_id,validator_version,verification_certificate_id,resolution_status,dependency_fingerprint,policy_version. Extend existing graph/certificates; no new DB.

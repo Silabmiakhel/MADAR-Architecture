@@ -1,0 +1,5 @@
+# MADAR-ALG-094-003 — Adaptive Semantic Consistency Verification
+V0 existing certificate; V1 Rust rules; V2 similarity for candidates only; V3 NLI entailment/contradiction/neutral; V4 qualified deputy; V5 master. Map to 082; NLI not truth authority.
+توابع: [evaluate_semantic_relation](../../functions/094/MADAR-FN-094-009.md)، [classify_conflict](../../functions/094/MADAR-FN-094-010.md)، [validate_conflict_resolution](../../functions/094/MADAR-FN-094-017.md)
+قوانین: [SCR-001](../../rules/094/SCR-001.md)، [SCR-005](../../rules/094/SCR-005.md)، [SCR-008](../../rules/094/SCR-008.md)، [SCR-010](../../rules/094/SCR-010.md)، [SCR-011](../../rules/094/SCR-011.md)، [SCR-012](../../rules/094/SCR-012.md)، [SCR-014](../../rules/094/SCR-014.md)، [SCR-021](../../rules/094/SCR-021.md)
+[ساختار](../../project_structure/094/structure.md)
