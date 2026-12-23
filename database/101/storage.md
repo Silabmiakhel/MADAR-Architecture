@@ -1,0 +1,2 @@
+# Storage
+Extend Skill Library and existing registry; no independent DB. Formula types Architecture,Scientific,Learning,Resource,Validation. Scientific formulas source grounded; internal formulas approved architecture. Receipts reference Evidence DNA and certificates 084. Exact arithmetic does not prove formula applicability.
