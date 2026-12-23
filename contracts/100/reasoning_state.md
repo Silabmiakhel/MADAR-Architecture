@@ -1,0 +1,3 @@
+# Contracts
+ReasoningUnitStatus: Validated,RequiresReview,Invalidated,Unresolved. RecalculationStrategy: ReuseValidated,Incremental,FullRebuild. ReasoningUnit: id,dependency_refs,evidence_refs,output_ref,fingerprint,status.
+DNA: reasoning_state_id,request_id,conversation_scope_id,snapshot_id,previous_state_ref,reasoning_program_ref,input_fingerprint,reasoning_unit_refs,changed_input_refs,affected_unit_refs,reused_unit_refs,recalculated_unit_refs,validation_certificate_refs,recalculation_strategy,estimated_full_cost,actual_incremental_cost,retention_policy_id,security_scope,validation_status,policy_version. Extend Argument/Execution Plan DNA.

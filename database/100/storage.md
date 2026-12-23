@@ -1,0 +1,2 @@
+# Storage
+Existing memory/cache/Argument DNA; references not duplicate source text; RS0 no optional retention,RS1 temporary request,RS2 active conversation,RS3 authorized reusable,RS4 validated experience. Enforce scope, retention and invalidation. No hidden chain of thought.

@@ -1,0 +1,5 @@
+# MADAR-FN-100-009 — validate_reasoning_unit
+Design responsibility; reuse existing functions 073/084/093/096; no executable code.
+[ALG-003](../../algorithms/100/MADAR-ALG-100-003.md), [ALG-004](../../algorithms/100/MADAR-ALG-100-004.md)
+[IRR-004](../../rules/100/IRR-004.md), [IRR-005](../../rules/100/IRR-005.md), [IRR-010](../../rules/100/IRR-010.md), [IRR-011](../../rules/100/IRR-011.md), [IRR-012](../../rules/100/IRR-012.md), [IRR-013](../../rules/100/IRR-013.md), [IRR-019](../../rules/100/IRR-019.md)
+[معماری](../../architecture/MADAR-ARCH-100.md) | [ساختار](../../project_structure/100/structure.md)
