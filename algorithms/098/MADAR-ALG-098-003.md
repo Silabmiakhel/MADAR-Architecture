@@ -1,0 +1,5 @@
+# MADAR-ALG-098-003 — Risk-Based Regression Test Prioritization
+P(t)=(ws*S+wi*I+wf*F+wu*U)/(1+lambda*C); normalized importance, impact, failure, uncertainty, cost; calibrated weights; order only, never omit mandatory tests.
+توابع: [collect_mandatory_tests](../../functions/098/MADAR-FN-098-004.md)، [prioritize_regression_tests](../../functions/098/MADAR-FN-098-006.md)، [evaluate_protection_policy](../../functions/098/MADAR-FN-098-013.md)
+قوانین: [RPR-001](../../rules/098/RPR-001.md)، [RPR-002](../../rules/098/RPR-002.md)، [RPR-004](../../rules/098/RPR-004.md)، [RPR-005](../../rules/098/RPR-005.md)، [RPR-009](../../rules/098/RPR-009.md)، [RPR-018](../../rules/098/RPR-018.md)، [RPR-019](../../rules/098/RPR-019.md)، [RPR-024](../../rules/098/RPR-024.md)، [RPR-026](../../rules/098/RPR-026.md)
+[ساختار](../../project_structure/098/structure.md)

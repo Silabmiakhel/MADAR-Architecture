@@ -1,0 +1,5 @@
+# MADAR-ALG-098-005 — Regression Counterexample Preservation
+Verified error→056 root cause→verified correction→regression case→protected capability. Deduplicate representative cases without dropping unique critical cases; separate training and independent tests under 058.
+توابع: [deduplicate_test_cases](../../functions/098/MADAR-FN-098-007.md)، [register_counterexample](../../functions/098/MADAR-FN-098-014.md)، [validate_test_independence](../../functions/098/MADAR-FN-098-015.md)، [request_targeted_correction](../../functions/098/MADAR-FN-098-018.md)، [register_regression_experience](../../functions/098/MADAR-FN-098-020.md)
+قوانین: [RPR-010](../../rules/098/RPR-010.md)، [RPR-011](../../rules/098/RPR-011.md)، [RPR-012](../../rules/098/RPR-012.md)، [RPR-013](../../rules/098/RPR-013.md)، [RPR-014](../../rules/098/RPR-014.md)، [RPR-015](../../rules/098/RPR-015.md)، [RPR-023](../../rules/098/RPR-023.md)
+[ساختار](../../project_structure/098/structure.md)

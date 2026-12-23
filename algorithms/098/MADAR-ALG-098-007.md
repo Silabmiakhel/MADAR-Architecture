@@ -1,0 +1,5 @@
+# MADAR-ALG-098-007 — Runtime Regression Monitoring
+Use existing telemetry after controlled release; investigate suspicious changes, stop rollout on confirmed regression, safe stop for critical violation, rollback 042 only if prior version currently valid; otherwise qualified fallback.
+توابع: [detect_capability_regression](../../functions/098/MADAR-FN-098-012.md)، [qualify_candidate_release](../../functions/098/MADAR-FN-098-016.md)، [monitor_release_regression](../../functions/098/MADAR-FN-098-017.md)، [request_targeted_correction](../../functions/098/MADAR-FN-098-018.md)، [generate_regression_report](../../functions/098/MADAR-FN-098-019.md)، [register_regression_experience](../../functions/098/MADAR-FN-098-020.md)
+قوانین: [RPR-002](../../rules/098/RPR-002.md)، [RPR-006](../../rules/098/RPR-006.md)، [RPR-008](../../rules/098/RPR-008.md)، [RPR-016](../../rules/098/RPR-016.md)، [RPR-019](../../rules/098/RPR-019.md)، [RPR-020](../../rules/098/RPR-020.md)، [RPR-021](../../rules/098/RPR-021.md)، [RPR-022](../../rules/098/RPR-022.md)، [RPR-023](../../rules/098/RPR-023.md)، [RPR-026](../../rules/098/RPR-026.md)
+[ساختار](../../project_structure/098/structure.md)

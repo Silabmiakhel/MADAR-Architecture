@@ -1,0 +1,5 @@
+# Intelligence Regression Center
+Settings → Intelligence Center → Performance & Quality → Regression.
+Metrics: Protected Capabilities, Detected Regressions, Qualified Releases, Blocked Releases, Regression Coverage, Evaluation Cost, Recurring Errors, Deputy Retention.
+Controls: Adaptive Test Selection, Risk-Based Prioritization, Progressive Evaluation, Full Evaluation Schedule, Evaluation Resource Budget, Statistical Confidence Policy. Protected: Scientific Protection Gate, Security Regression Gate, Independent Test Protection.
+Management: Protected Capability Matrix, Version Comparison, Regression Test Registry, Scientific Regression Reports, Counterexample Library, Affected Capability Inspector, Evaluation History, Correction Tasks, Release Qualification, Deputy Retention Reports, Rollback History. Rust enforcement Django UI.

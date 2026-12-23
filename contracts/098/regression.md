@@ -1,0 +1,4 @@
+# قرارداد
+RegressionStatus: Improved, Stable, Regressed, Inconclusive, NotEvaluated. QualificationDecision: Qualified, Blocked, RequiresAdditionalEvaluation.
+RegressionEvaluation: baseline_snapshot,candidate_snapshot,capability_id,benchmark_id,protection_policy,status.
+DNA: evaluation_id,baseline_snapshot_id,candidate_snapshot_id,changed_component_refs,affected_capability_refs,mandatory_test_refs,selected_test_refs,dataset_version,evaluator_version,hardware_profile_id,baseline_metrics,candidate_metrics,metric_deltas,uncertainty_intervals,protection_policy_version,regression_status,failure_refs,correction_task_refs,evaluation_cost,qualification_decision.

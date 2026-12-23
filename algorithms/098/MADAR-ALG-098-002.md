@@ -1,0 +1,5 @@
+# MADAR-ALG-098-002 — Paired Scientific Evaluation
+Compare same independent questions under comparable conditions; delta_i=Qcandidate−Qbaseline; reverse direction for lower-is-better metrics; consider uncertainty and sample size.
+توابع: [resolve_baseline_results](../../functions/098/MADAR-FN-098-008.md)، [validate_baseline_compatibility](../../functions/098/MADAR-FN-098-009.md)، [evaluate_paired_results](../../functions/098/MADAR-FN-098-010.md)، [estimate_metric_uncertainty](../../functions/098/MADAR-FN-098-011.md)، [detect_capability_regression](../../functions/098/MADAR-FN-098-012.md)
+قوانین: [RPR-002](../../rules/098/RPR-002.md)، [RPR-007](../../rules/098/RPR-007.md)، [RPR-008](../../rules/098/RPR-008.md)، [RPR-015](../../rules/098/RPR-015.md)، [RPR-017](../../rules/098/RPR-017.md)، [RPR-024](../../rules/098/RPR-024.md)، [RPR-025](../../rules/098/RPR-025.md)
+[ساختار](../../project_structure/098/structure.md)
