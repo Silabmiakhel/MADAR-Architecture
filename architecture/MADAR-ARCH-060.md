@@ -1,0 +1,13 @@
+# MADAR-ARCH-060 — Intelligence Memory Lifecycle & Hierarchical Storage (IMLS)
+تأییدشده؛ حیاتی؛ A/D.
+L0 Active VRAM/RAM، L1 Hot RAM، L2 Warm NVMe، L3 Cold SSD/HDD، L4 Archive persistent. فیزیکی نه حافظه منطقی موازی. Hot/Warm/Cool/Cold/Archived براساس دفعات، تازگی، اهمیت، هزینه بازیابی، اندازه و پیش‌بینی؛ حرارت معیار اعتبار علمی نیست.
+نمونه 32GB RAM ×25%=8GB، باقی 24GB؛ Governor بودجه واقعی. 017 predictive migration برای A&Q/FK/routes/skills/index/results/prepared context؛ خروج از RAM بدون حذف نسخه پایدار.
+DNA: memory_id MEM-000125, memory_type procedural, storage_tier L2, temperature warm, access_count 12480, importance critical, size_bytes 24576, version 4, content_hash sha256:..., retention_policy persistent, integrity_status verified, migration_allowed true.
+فشرده‌سازی: متن lossless، تجربه structured، log batch، نسخه delta/shared، مهارت compact، duplicate single reference، embedding quantization پس از آزمون، active cache. شواهد و ارجاعات بدون تغییر.
+ALG-060-001 پیشنهادی: observe access → estimate temperature → budget → choose tier → copy/check hash → atomic reference update → evict cache only → measure. توابع classify_temperature, select_tier, migrate_verified, prefetch, compress_lossless, verify_integrity. LRU/LFU/TinyLFU؛ عدم حذف authoritative data.
+تکنالوژی: Hierarchical Storage Management, Tiered Storage, Hot–Warm–Cold Architecture, LRU, LFU, TinyLFU, Predictive Prefetching, Memory-Mapped Files, Zero-Copy, Zstandard, LZ4, Content-Addressable Storage, Incremental Snapshots, Data Compaction, Asynchronous I/O, Vector Quantization.
+منابع ارسالی: https://arxiv.org/abs/1512.00727 ؛ https://github.com/moka-rs/moka ؛ https://github.com/facebook/zstd ؛ https://github.com/lz4/lz4 ؛ https://qdrant.tech/documentation/guides/quantization/ ؛ https://www.postgresql.org/docs/current/storage-toast.html ؛ بررسی زنده نشده.
+UI Model Resources → Memory Center → Storage Management. فرضی total 2.48TB, active 2.4GB, hot 6.8GB, hit 92%, savings 38%, verified؛ L2 240GB,L3 850GB,L4 1380.8GB. migration/prefetch/compression/budget configurable؛ integrity/evidence preservation required. مکان، حجم، سرعت، تاریخچه و سلامت.
+ساختار rust_core/crates/memory/madar-memory/src/{tiering,temperature,migration,prefetching,lifecycle}/ ؛ rust_core/crates/persistence/madar-storage/src/{compression,compaction,integrity}/ ؛ configuration/memory_policies/ ؛ tests/memory_lifecycle/ ؛ docs/architecture/MADAR-ARCH-060.md.
+سازگاری 014,015,017,023,024,031,034,038,042,043,053,059,MEM-001. KV متعلق 023/034.
+مراحل usage/Moka/compression کم، migration/prefetch متوسط، lifecycle بالا. ابتدا RAM/NVMe؛ hit rate/retrieval/P95/integrity آزمون. بدون کود اجرایی.
