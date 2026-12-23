@@ -1,0 +1,4 @@
+# قرارداد
+GenerationBudget: initial_tokens:u32, maximum_tokens:u32, extension_tokens:u32, max_extensions:u8. سقف مجموع اولیه و تکمیل رعایت شود.
+GenerationCompletion: Complete, MissingComponents, BudgetExhausted, EvidenceInsufficient, Cancelled, BackendFailure.
+DNA: generation_id, request_id, model_id, tokenizer_version, snapshot_id, language, response_type, complexity_level, required_component_ids, initial_token_budget, maximum_token_budget, actual_generated_tokens, extension_count, missing_component_ids, completion_status, validation_status, generation_time_us, policy_version. توسعه 081/086، نه DB مستقل.

@@ -1,0 +1,5 @@
+# MADAR-ALG-090-002 — Empirical Generation Budget Learning
+EWMA E_t=alpha*X_t+(1-alpha)*E_previous, O(1); track P50/P90/P95 separately, by model/tokenizer/language/type. Validated responses only; record failures separately to avoid selection bias.
+توابع: [load_budget_profile](../../functions/090/MADAR-FN-090-005.md)، [update_budget_profile](../../functions/090/MADAR-FN-090-006.md)، [record_generation_metrics](../../functions/090/MADAR-FN-090-015.md)، [register_budget_experience](../../functions/090/MADAR-FN-090-016.md)
+قوانین: [GBR-010](../../rules/090/GBR-010.md)، [GBR-011](../../rules/090/GBR-011.md)، [GBR-012](../../rules/090/GBR-012.md)، [GBR-016](../../rules/090/GBR-016.md)، [GBR-017](../../rules/090/GBR-017.md)
+[معماری](../../architecture/MADAR-ARCH-090.md) | [ساختار](../../project_structure/090/structure.md)

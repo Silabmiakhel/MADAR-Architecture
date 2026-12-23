@@ -1,0 +1,5 @@
+# MADAR-ALG-090-004 — Bounded Targeted Generation Extension
+Identify missing component; estimate extension; reserve resources; extend with evidence; reuse KV only if compatible; revalidate dependent claims and coherence; bounded attempts; abstain or explicit limitations if insufficient.
+توابع: [reserve_generation_resources](../../functions/090/MADAR-FN-090-008.md)، [identify_missing_components](../../functions/090/MADAR-FN-090-011.md)، [estimate_extension_budget](../../functions/090/MADAR-FN-090-012.md)، [request_targeted_extension](../../functions/090/MADAR-FN-090-013.md)، [validate_extended_response](../../functions/090/MADAR-FN-090-014.md)
+قوانین: [GBR-002](../../rules/090/GBR-002.md)، [GBR-005](../../rules/090/GBR-005.md)، [GBR-007](../../rules/090/GBR-007.md)، [GBR-008](../../rules/090/GBR-008.md)، [GBR-009](../../rules/090/GBR-009.md)، [GBR-013](../../rules/090/GBR-013.md)، [GBR-014](../../rules/090/GBR-014.md)، [GBR-015](../../rules/090/GBR-015.md)، [GBR-018](../../rules/090/GBR-018.md)
+[معماری](../../architecture/MADAR-ARCH-090.md) | [ساختار](../../project_structure/090/structure.md)

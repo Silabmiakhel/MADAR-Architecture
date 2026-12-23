@@ -1,0 +1,5 @@
+# MADAR-ALG-090-003 — Scientific Completion Detection
+Parse Response IR; match required components; check evidence, conditions, exceptions; detect truncation and missing components; invoke existing scientific validation; approve or targeted completion.
+توابع: [detect_incomplete_generation](../../functions/090/MADAR-FN-090-009.md)، [check_response_coverage](../../functions/090/MADAR-FN-090-010.md)، [identify_missing_components](../../functions/090/MADAR-FN-090-011.md)، [validate_extended_response](../../functions/090/MADAR-FN-090-014.md)
+قوانین: [GBR-002](../../rules/090/GBR-002.md)، [GBR-005](../../rules/090/GBR-005.md)، [GBR-006](../../rules/090/GBR-006.md)، [GBR-009](../../rules/090/GBR-009.md)، [GBR-014](../../rules/090/GBR-014.md)، [GBR-018](../../rules/090/GBR-018.md)
+[معماری](../../architecture/MADAR-ARCH-090.md) | [ساختار](../../project_structure/090/structure.md)
