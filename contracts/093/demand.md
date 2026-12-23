@@ -1,0 +1,3 @@
+# قرارداد
+ExecutionDemand: Mandatory, Required, Conditional, Deferred, Reusable, Unnecessary. Separate from Task Lifecycle 050. ActivationDecision: Execute, ReuseValidatedResult, WaitForDependency, EvaluateCondition, SkipOptional, FailValidation. ConditionState: Satisfied, NotSatisfied, Unknown.
+DNA extension of Execution Plan: request_id, execution_plan_id, snapshot_id, graph_version, mandatory_node_ids, required_node_ids, conditional_node_ids, executed_node_ids, reused_node_ids, skipped_optional_node_ids, dependency_expansion_count, execution_cost_us, planning_overhead_us, completion_status, validation_status, policy_version. No separate DB.

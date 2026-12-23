@@ -1,0 +1,5 @@
+# MADAR-ALG-093-002 — Lazy Conditional Activation
+Activate deep retrieval for evidence gaps, master for deputy qualification gap, advanced reasoning for demonstrated complexity, additional verification for insufficiency, cross-domain search for scientific need, response extension for incompleteness, external intelligence only when necessary and authorized. Unknown is not false; use existing policy engine.
+توابع: [classify_execution_demand](../../functions/093/MADAR-FN-093-005.md)، [evaluate_activation_condition](../../functions/093/MADAR-FN-093-006.md)، [identify_ready_nodes](../../functions/093/MADAR-FN-093-009.md)، [activate_required_node](../../functions/093/MADAR-FN-093-010.md)
+قوانین: [DER-001](../../rules/093/DER-001.md)، [DER-004](../../rules/093/DER-004.md)، [DER-005](../../rules/093/DER-005.md)، [DER-011](../../rules/093/DER-011.md)، [DER-013](../../rules/093/DER-013.md)، [DER-016](../../rules/093/DER-016.md)، [DER-021](../../rules/093/DER-021.md)
+[ساختار](../../project_structure/093/structure.md)

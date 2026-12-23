@@ -1,0 +1,5 @@
+# MADAR-ALG-093-004 — Incremental Dependency Activation
+Activate only newly required branch and incomplete prerequisites; preserve compatible completed nodes; bounded expansion; reject cycles.
+توابع: [collect_required_dependencies](../../functions/093/MADAR-FN-093-004.md)، [activate_required_node](../../functions/093/MADAR-FN-093-010.md)، [expand_dependency_closure](../../functions/093/MADAR-FN-093-011.md)، [validate_dependency_graph](../../functions/093/MADAR-FN-093-012.md)، [detect_dependency_cycle](../../functions/093/MADAR-FN-093-013.md)
+قوانین: [DER-001](../../rules/093/DER-001.md)، [DER-003](../../rules/093/DER-003.md)، [DER-009](../../rules/093/DER-009.md)، [DER-010](../../rules/093/DER-010.md)، [DER-011](../../rules/093/DER-011.md)، [DER-013](../../rules/093/DER-013.md)، [DER-021](../../rules/093/DER-021.md)
+[ساختار](../../project_structure/093/structure.md)

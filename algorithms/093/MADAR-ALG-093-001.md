@@ -1,0 +1,5 @@
+# MADAR-ALG-093-001 — Backward Dependency Traversal
+Start from required outputs and mandatory nodes; traverse reverse dependencies with iterative DFS/BFS; evaluate conditions; resolve validated reusable outputs; validate closure; submit ready nodes. O(V+E), O(V) auxiliary.
+توابع: [resolve_required_outputs](../../functions/093/MADAR-FN-093-001.md)، [load_execution_graph](../../functions/093/MADAR-FN-093-002.md)، [identify_mandatory_nodes](../../functions/093/MADAR-FN-093-003.md)، [collect_required_dependencies](../../functions/093/MADAR-FN-093-004.md)، [classify_execution_demand](../../functions/093/MADAR-FN-093-005.md)، [validate_dependency_graph](../../functions/093/MADAR-FN-093-012.md)، [detect_dependency_cycle](../../functions/093/MADAR-FN-093-013.md)
+قوانین: [DER-001](../../rules/093/DER-001.md)، [DER-002](../../rules/093/DER-002.md)، [DER-003](../../rules/093/DER-003.md)، [DER-009](../../rules/093/DER-009.md)، [DER-011](../../rules/093/DER-011.md)، [DER-012](../../rules/093/DER-012.md)، [DER-016](../../rules/093/DER-016.md)، [DER-017](../../rules/093/DER-017.md)
+[ساختار](../../project_structure/093/structure.md)
