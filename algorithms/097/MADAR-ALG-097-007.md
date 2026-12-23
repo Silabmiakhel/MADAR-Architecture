@@ -1,0 +1,5 @@
+# MADAR-ALG-097-007 — Incremental Architecture Verification
+Identify changed files/modules and fingerprints; resolve affected contracts; traverse reverse dependencies; select tests; execute mandatory global and affected tests; record results; periodic full validation.
+توابع: [identify_changed_components](../../functions/097/MADAR-FN-097-011.md)، [collect_affected_components](../../functions/097/MADAR-FN-097-012.md)، [select_architecture_tests](../../functions/097/MADAR-FN-097-013.md)، [run_fitness_functions](../../functions/097/MADAR-FN-097-014.md)، [validate_release_conformance](../../functions/097/MADAR-FN-097-017.md)، [record_architecture_metrics](../../functions/097/MADAR-FN-097-020.md)
+قوانین: [AOR-010](../../rules/097/AOR-010.md)، [AOR-011](../../rules/097/AOR-011.md)، [AOR-012](../../rules/097/AOR-012.md)، [AOR-015](../../rules/097/AOR-015.md)، [AOR-017](../../rules/097/AOR-017.md)، [AOR-020](../../rules/097/AOR-020.md)، [AOR-021](../../rules/097/AOR-021.md)، [AOR-022](../../rules/097/AOR-022.md)، [AOR-025](../../rules/097/AOR-025.md)، [AOR-026](../../rules/097/AOR-026.md)
+[ساختار](../../project_structure/097/structure.md)

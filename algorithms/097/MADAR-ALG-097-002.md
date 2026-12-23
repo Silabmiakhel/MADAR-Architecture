@@ -1,0 +1,5 @@
+# MADAR-ALG-097-002 — Canonical Capability Ownership Resolution
+Lookup exact IDs/contracts first; identify existing owner; reuse or extend existing capability; otherwise assign owner and contract. Semantic similarity only suggests duplicate review, never automatic merge.
+توابع: [resolve_module_owner](../../functions/097/MADAR-FN-097-003.md)، [resolve_capability_owner](../../functions/097/MADAR-FN-097-004.md)، [resolve_data_owner](../../functions/097/MADAR-FN-097-005.md)، [find_duplicate_candidates](../../functions/097/MADAR-FN-097-008.md)، [validate_contract_ownership](../../functions/097/MADAR-FN-097-009.md)، [validate_policy_ownership](../../functions/097/MADAR-FN-097-010.md)
+قوانین: [AOR-001](../../rules/097/AOR-001.md)، [AOR-002](../../rules/097/AOR-002.md)، [AOR-003](../../rules/097/AOR-003.md)، [AOR-004](../../rules/097/AOR-004.md)، [AOR-005](../../rules/097/AOR-005.md)، [AOR-008](../../rules/097/AOR-008.md)، [AOR-011](../../rules/097/AOR-011.md)، [AOR-014](../../rules/097/AOR-014.md)، [AOR-024](../../rules/097/AOR-024.md)، [AOR-025](../../rules/097/AOR-025.md)
+[ساختار](../../project_structure/097/structure.md)

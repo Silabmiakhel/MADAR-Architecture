@@ -1,0 +1,2 @@
+# ذخیره
+Extend existing Architecture Registry, versioned ownership, typed edges, exception expiry, conformance reports and release manifests. No separate database/registry. Approved design vs implementation vs deployment tracked separately.
