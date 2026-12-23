@@ -1,0 +1,5 @@
+# MADAR-ALG-099-002 — Information Acquisition Action Selection
+Select eligible existing actions; IAA-001..012: FK 014, retrieval 044, Atlas 020, scope 091, span 095, complementary evidence 083, clarification 087, deputy 024, master 033, conflict 094, verification 082, gap registration 044. No independent executor.
+توابع: [identify_information_gaps](../../functions/099/MADAR-FN-099-002.md)، [classify_gap_importance](../../functions/099/MADAR-FN-099-003.md)، [collect_acquisition_actions](../../functions/099/MADAR-FN-099-004.md)، [filter_eligible_actions](../../functions/099/MADAR-FN-099-005.md)، [rank_acquisition_actions](../../functions/099/MADAR-FN-099-010.md)، [select_next_action](../../functions/099/MADAR-FN-099-011.md)
+قوانین: [IVR-001](../../rules/099/IVR-001.md)، [IVR-004](../../rules/099/IVR-004.md)، [IVR-005](../../rules/099/IVR-005.md)، [IVR-007](../../rules/099/IVR-007.md)، [IVR-015](../../rules/099/IVR-015.md)، [IVR-016](../../rules/099/IVR-016.md)، [IVR-017](../../rules/099/IVR-017.md)، [IVR-018](../../rules/099/IVR-018.md)
+[ساختار](../../project_structure/099/structure.md)

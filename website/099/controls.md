@@ -1,0 +1,5 @@
+# Information Acquisition Center
+Settings → Intelligence Center → Execution Optimization → Information Value.
+Metrics: Information Gaps, Resolved Gaps, Acquisition Success, Avoided Operations, Master Calls Avoided, Scientific Coverage, Acquisition Cost, Planning Overhead.
+Controls: Adaptive Information Acquisition, Historical Value Estimation, Marginal Gain Optimization, Maximum Acquisition Steps, Acquisition Resource Budget, Minimum Optional Action Value. Protected: Mandatory Evidence Coverage, Scientific Sufficiency, Source Authorization.
+Management: Information Gap Registry, Acquisition Action Registry, Action Value Inspector, Scientific Coverage Reports, Acquisition History, Repeated Operation Reports, Calibration Reports, Deputy Learning Reports, Benchmark Comparison, Version & Rollback. Django control Rust enforcement.

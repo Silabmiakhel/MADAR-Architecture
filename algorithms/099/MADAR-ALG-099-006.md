@@ -1,0 +1,5 @@
+# MADAR-ALG-099-006 — Experience-Guided Value Calibration
+p_hat=(s+alpha)/(n+alpha+beta); validated gap resolution success, stratify by language/domain/action/version; sparse groups use broader uncertain estimates. Track selection bias and uncertainty.
+توابع: [estimate_action_success](../../functions/099/MADAR-FN-099-006.md)، [calibrate_action_estimates](../../functions/099/MADAR-FN-099-016.md)، [record_acquisition_metrics](../../functions/099/MADAR-FN-099-017.md)، [register_acquisition_experience](../../functions/099/MADAR-FN-099-018.md)
+قوانین: [IVR-008](../../rules/099/IVR-008.md)، [IVR-009](../../rules/099/IVR-009.md)، [IVR-010](../../rules/099/IVR-010.md)، [IVR-019](../../rules/099/IVR-019.md)، [IVR-020](../../rules/099/IVR-020.md)، [IVR-021](../../rules/099/IVR-021.md)، [IVR-023](../../rules/099/IVR-023.md)
+[ساختار](../../project_structure/099/structure.md)

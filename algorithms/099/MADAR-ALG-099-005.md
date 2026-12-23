@@ -1,0 +1,5 @@
+# MADAR-ALG-099-005 — Bounded Information Acquisition
+Stop optional when sufficient or no material benefit; detect repeats; bounded continuation for missing mandatory evidence; budget exhausted means qualified limited answer or abstention; absence of results not proof of absence; enforce authorization.
+توابع: [filter_eligible_actions](../../functions/099/MADAR-FN-099-005.md)، [detect_repeated_acquisition](../../functions/099/MADAR-FN-099-013.md)، [evaluate_stopping_conditions](../../functions/099/MADAR-FN-099-014.md)، [validate_scientific_sufficiency](../../functions/099/MADAR-FN-099-015.md)
+قوانین: [IVR-002](../../rules/099/IVR-002.md)، [IVR-004](../../rules/099/IVR-004.md)، [IVR-005](../../rules/099/IVR-005.md)، [IVR-006](../../rules/099/IVR-006.md)، [IVR-007](../../rules/099/IVR-007.md)، [IVR-011](../../rules/099/IVR-011.md)، [IVR-012](../../rules/099/IVR-012.md)، [IVR-013](../../rules/099/IVR-013.md)، [IVR-014](../../rules/099/IVR-014.md)، [IVR-016](../../rules/099/IVR-016.md)، [IVR-017](../../rules/099/IVR-017.md)، [IVR-024](../../rules/099/IVR-024.md)
+[ساختار](../../project_structure/099/structure.md)

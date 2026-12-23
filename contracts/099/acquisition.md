@@ -1,0 +1,3 @@
+# قرارداد
+InformationGapState: Unresolved,PartiallyResolved,Resolved,Conflicting,NotApplicable. AcquisitionDecision: ExecuteRequired,ExecuteOptional,Complete,InsufficientEvidence,BudgetExhausted. AcquisitionEstimate: action_id,gap_refs,estimated_gain,estimated_cost,policy_version. Reject NaN/nonfinite; explicit comparable units.
+DNA: acquisition_id,request_id,snapshot_id,information_gap_refs,mandatory_gap_refs,candidate_action_refs,selected_action_refs,completed_action_refs,resolved_gap_refs,remaining_gap_refs,estimated_information_gain,actual_coverage_gain,estimated_cost,actual_cost,calibration_version,stopping_reason,scientific_validation_status,policy_version.
