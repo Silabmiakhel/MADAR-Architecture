@@ -1,0 +1,14 @@
+# MADAR-ARCH-063 — IKII
+Intelligent Knowledge Ingestion & Incremental Indexing
+تأییدشده؛ بنیادی و حیاتی؛ A/D.
+خط تولید: Source Registration → Content Fingerprinting → Structural Analysis → Semantic Chunking → Knowledge Processing → Incremental Indexing → Scientific Validation → Atomic Knowledge Release. پردازش سنگین تحت Governor در پس‌زمینه.
+5000 کتاب +20 جدید: پردازش کامل 5020 در برابر 20، کاهش تعداد 99.60% نه زمان. تغییر فصل سوم فقط فصل و وابستگی‌ها؛ تغییر embedding/index ممکن است بازسازی کامل بخواهد.
+DNA: source_id BOOK-000125, language ar, version 3, content_hash sha256, chapters 24, total_chunks 1840, processed_chunks 1840, embedding_version 1.0.0, index_status completed, scientific_review approved, dependency_status updated, release_status active. اتصال Source Registry.
+اولویت داخلی P0 غیرفعال‌سازی نامعتبر، P1 اصلاح، P2 تقاضای کاربران، P3 کتاب جدید، P4 روابط، P5 optimization، P6 آزمایش؛ تابع Governor.
+تکنالوژی‌ها: Incremental Indexing, Incremental Embedding, Content Fingerprinting, Merkle Tree, Change Data Capture, Dependency Tracking, Semantic Chunking, Hierarchical Chunking, Batch Embedding, Idempotent Ingestion, Checkpointing, Index Compaction, Atomic Index Switching, Document Versioning, Content-Addressable Storage.
+ALG-063-001 پیشنهادی: register_source, fingerprint, detect_changes, analyze_structure, chunk_changed_sections, batch_embed, update_dependencies, validate_index, atomic_release. Hash و Merkle برای تغییر، checkpoint و idempotency، snapshot سازگار.
+منابع ارسالی: https://github.com/quickwit-oss/tantivy ; https://qdrant.tech/documentation/concepts/points/ ; https://qdrant.tech/documentation/concepts/collections/ ; https://debezium.io/documentation/ ; https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
+UI Model Resources → Knowledge Base → Ingestion. فرضی registered 5020,indexed 5008,queue 12,chunks 4.82M,duplicate 18.4%,V.124؛ BOOK-005009 85% chunking، 005010 62% embedding، 005011 40% review، 005012 15% analysis. Incremental/background/dedup configurable؛ integrity/scientific/version required. پیشرفت، منابع، خطا، تاریخچه، توقف/ادامه.
+ساختار rust_core/crates/knowledge/madar-ingestion/src/{fingerprinting,structure_analysis,change_detection,chunking,incremental_processing}/ ؛ madar-indexing/src/{incremental,batch_processing,dependencies,index_validation}/ ؛ configuration/ingestion_policies/ ؛ tests/knowledge_ingestion/ ؛ docs/architecture/MADAR-ARCH-063.md.
+سازگاری 014,019,020,021,036,038,042,050,057,058,060,062؛ توسعه زیرساخت موجود نه موتور موازی.
+مراحل hash/changes کم، incremental/batch متوسط، dependencies بالا، atomic release متوسط بالا. آزمون اختصاصی و بررسی زنده منابع انجام نشده.
