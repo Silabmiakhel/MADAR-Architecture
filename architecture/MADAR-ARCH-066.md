@@ -1,0 +1,14 @@
+# MADAR-ARCH-066 — Adaptive Model Residency & Lifecycle Management (AMRL)
+تأییدشده؛ اولویت بالا؛ A/D؛ Rust بالا.
+Registered → Stored SSD/NVMe → Loading → Ready → Processing → Idle → Draining → Unloaded؛ reload ممکن؛ خروج حذف وزن/تجربه/قابلیت نیست.
+سیاست اولیه master ready اگر ظرفیت؛ deputy ready/adaptive؛ embedding ready؛ reranker usage؛ verifier demand؛ translation on demand؛ specialized adaptive؛ training idle؛ experimental lab.
+مثال VRAM24GB: master8 deputy4 embedding1 reranker1 verifier3 translation3 specialized4؛ occupied9 free15 در نمونه master+embedding؛ KV/overhead لحاظ نشده.
+Predictive loading با 017، تقاضا/هزینه load/ظرفیت. جلوگیری thrashing: Minimum Residency Time, Idle Timeout, Hysteresis, Model Pinning, Reference Counting, Singleflight Loading, Predictive Preloading, Graceful Unloading, Memory Admission Control. عدم قطع وظیفه جاری.
+منابع ارسالی https://docs.ollama.com/faq (keep alive پنج دقیقه پیش‌فرض طبق متن)، https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_management.html ؛ https://docs.rs/moka/latest/moka/index.html ؛ Moka metadata نه آزادسازی VRAM. بررسی مجدد نشده.
+تکنالوژی Tokio, Arc, Moka, Candle, Reqwest, Tonic, NVML Wrapper, Ollama API, Triton Model Control, Memory Mapping.
+DNA model_id MODEL-000125, residency_policy adaptive, runtime_status ready, active_requests 0, minimum_residency_seconds 300, idle_timeout_seconds 600, estimated_memory_mb 4096, pinned false, preloading_allowed true, unloading_allowed true؛ فرضی.
+ALG-066-001 پیشنهادی: request → check ready → singleflight → governor lease → load → ready → reference count → drain when idle and policy permits → unload → release. توابع ensure_resident, acquire_model, release_model, evaluate_eviction, drain_model, preload_model. جلوگیری race و حفظ snapshot؛ cold start/KV loss.
+UI Settings → Model Management → Model Lifecycle؛ Master Ready, Deputy Processing, Embedding Ready, Reranker Idle, Translation Unloaded, Specialized Stored؛ loading time/cold start/memory/active requests/frequency/load-unload/preload success Not measured. سیاست، load، stop admission، unload، تاریخچه؛ API مدیریتی محدود.
+ساختار rust_core/crates/processing/madar-inference/src/lifecycle/{loading,unloading,state_management}/ ؛ residency/{policies,preloading,eviction,monitoring}/ ؛ configuration/model_residency/ ؛ tests/model_lifecycle/ ؛ docs/architecture/MADAR-ARCH-066.md.
+سازگاری 017,023,033,034,038,042,049,050,060,062,064,065؛ توسعه lifecycle نه resource manager موازی.
+مراحل status کم، controlled load/unload متوسط، idle timeout کم، singleflight/adaptive متوسط، predictive بالا. مدل پرتکرار دائماً unload نشود. benchmark مدار انجام نشده.
