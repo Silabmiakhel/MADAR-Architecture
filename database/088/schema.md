@@ -1,0 +1,3 @@
+# ساختار منطقی PostgreSQL
+request_inbox, tasks (050), validated_responses, delivery_outbox, delivery_attempts. توسعه جداول موجود، نه DB مستقل. Unique index هویت درخواست؛ partial index آماده ارسال؛ index next_attempt_at و request/response. ثبت پاسخ و تکمیل task و outbox در یک تراکنش. retention و حذف خصوصی مطابق سیاست موجود؛ زمان‌بندی و schema نهایی TBD.
+[معماری](../../architecture/MADAR-ARCH-088.md)
