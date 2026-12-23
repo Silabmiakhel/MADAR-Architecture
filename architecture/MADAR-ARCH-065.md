@@ -1,0 +1,12 @@
+# MADAR-ARCH-065 — Adaptive Numerical Precision & Model Compression (ANPMC)
+تأییدشده؛ A/B/D؛ Rust بالا.
+FP32 32bit 100%؛ FP16/BF16 16bit 50%؛ INT8 25%؛ INT4 12.5%؛ INT3 9.375%. حجم نظری weights=parameters*bits/8؛ 14B: 56/28/14/7 GB؛ INT4 کاهش 87.5%. KV/metadata/runtime اضافه.
+گزینه آزمایشی master BF16/INT8/INT4؛ deputy INT8/INT4؛ embedding/reranker FP16/INT8؛ language INT8؛ classifier INT8/INT4؛ verifier BF16/FP16/INT8؛ draft INT8/INT4. سبک‌ترین نسخه واجد صلاحیت.
+منابع ارسالی GPTQ https://arxiv.org/abs/2210.17323 ؛ AWQ https://arxiv.org/abs/2306.00978 (TinyChat بیش از 3x در شرایط پژوهش)؛ long context https://arxiv.org/abs/2505.20276 (ریسک چهار بیت و زبان غیرانگلیسی). بررسی مجدد نشده.
+تکنالوژی: Candle, candle-core, candle-transformers, GGUF, GGML Quantization, llama.cpp, ort, GPTQ, AWQ, Mixed Precision, KV Cache Quantization, Quantization-Aware Training. منابع https://github.com/huggingface/candle/blob/main/README.md ؛ https://github.com/huggingface/candle/blob/main/candle-examples/examples/quantized/main.rs .
+Precision Qualification Gate: reference/candidate → multilingual independent → scientific/fiqh → hardware → qualified/rejected fallback. صلاحیت خودکار منتقل نشود.
+ALG-065-001 پیشنهادی register_variant, estimate_weight_memory, check_backend_compatibility, benchmark_precision, qualify_variant, select_precision؛ DNA model/version/format/precision/backend/quality/peak memory/status. بدون کود اجرایی.
+UI Settings → Model Management → Numerical Precision؛ Master BF16, Deputy INT4, Embedding INT8, Verification FP16, Draft INT4 همگی Not tested؛ weight memory/peak VRAM/tokens per sec/science/Dari/Pashto/Arabic/English نامشخص؛ تاریخچه فعال‌سازی.
+ساختار rust_core/crates/processing/madar-inference/src/quantization/{precision_policy,compatibility,model_profiles,validation,selection}/ ؛ models/registry/ ؛ configuration/precision_policies/ ؛ tests/quantization/ ؛ docs/architecture/MADAR-ARCH-065.md.
+سازگاری 021,023,032,033,034,038,049,053,057,062,064,ADR-003؛ توسعه quantization موجود.
+مراحل ثبت precision حیاتی، GGUF Candle بالا، FP16/INT8/INT4 comparison و چهار زبان حیاتی، adaptive بالا، mixed آینده، QAT فقط نیاز. مدل آماده ابتدا؛ چند نسخه VRAM فقط منفعت اثبات‌شده. benchmark مدار انجام نشده.
