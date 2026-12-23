@@ -1,0 +1,5 @@
+# MADAR-ALG-092-004 — Adaptive Background Workload Throttling
+AIMD: high pressure B_next=beta*B (0<beta<1); stable spare capacity B_next=min(Bmax,B+alpha). Hysteresis, cooldown, bounded workers/batches; checkpoint safely; no permanent starvation where capacity permits.
+توابع: [evaluate_latency_objectives](../../functions/092/MADAR-FN-092-009.md)، [adjust_background_budget](../../functions/092/MADAR-FN-092-010.md)، [apply_workload_throttle](../../functions/092/MADAR-FN-092-011.md)، [restore_background_capacity](../../functions/092/MADAR-FN-092-012.md)، [detect_scheduler_oscillation](../../functions/092/MADAR-FN-092-016.md)
+قوانین: [MRS-004](../../rules/092/MRS-004.md)، [MRS-007](../../rules/092/MRS-007.md)، [MRS-008](../../rules/092/MRS-008.md)، [MRS-011](../../rules/092/MRS-011.md)، [MRS-014](../../rules/092/MRS-014.md)، [MRS-018](../../rules/092/MRS-018.md)
+[معماری](../../architecture/MADAR-ARCH-092.md) | [ساختار](../../project_structure/092/structure.md)

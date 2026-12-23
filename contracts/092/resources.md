@@ -1,0 +1,4 @@
+# قرارداد
+ResourceDemand: cpu_millicores:u32, ram_bytes:u64, vram_bytes:u64, gpu_compute_bp:u16, memory_bandwidth_bps:Option<u64>, disk_io_bps:Option<u64>, network_bps:Option<u64>. GPU compute estimate not physical reservation; unknown not zero.
+SchedulingDecision: Admit, AdmitThrottled, Defer, CheckpointAndPause, Reject.
+DNA: task_id, workload_type, priority, hardware_profile_id, resource_profile_id, estimated_cpu_millicores, estimated_ram_bytes, estimated_vram_bytes, estimated_gpu_compute_bp, dominant_resource_share, interference_estimate, scheduling_decision, throttle_level, resource_lease_id, policy_version, actual_resource_usage. Extend Task DNA and existing leases; no separate DB.
