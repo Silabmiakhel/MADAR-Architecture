@@ -1,0 +1,5 @@
+# Reasoning Compilation Center
+Model Resources → Skill Library → Program Specialization.
+Metrics: Qualified Programs, Specialized Programs, Successful Executions, Guard Failures, Master Calls Avoided, Deoptimization Rate, Execution P95, Net Compute Savings.
+Controls: Program Specialization, Composition, Profile-Guided Optimization, Minimum Expected Benefit, Compilation Resource Budget, Maximum Program Complexity. Protected: Applicability Guards, Scientific Validation, Fallback Availability.
+Management: Program Registry, Graph Inspector, Applicability Conditions, Specialization History, Qualification Reports, Guard Failure Reports, Deoptimization History, Deputy Learning Reports, Version & Rollback, Benchmark Comparison. Admin review/approve/pause/limit/rollback; Rust enforcement, Django UI.

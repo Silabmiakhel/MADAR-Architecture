@@ -1,0 +1,5 @@
+# MADAR-ALG-096-004 — Reasoning Program Deoptimization
+On guard failure stop incompatible path; resolve missing conditions, retrieve evidence, invoke 094 for conflict, escalate capability or use general path. Reuse only compatible validated intermediates at existing checkpoints.
+توابع: [evaluate_postconditions](../../functions/096/MADAR-FN-096-011.md)، [detect_guard_failure](../../functions/096/MADAR-FN-096-012.md)، [deoptimize_execution](../../functions/096/MADAR-FN-096-013.md)، [invalidate_specialization](../../functions/096/MADAR-FN-096-016.md)
+قوانین: [RCR-005](../../rules/096/RCR-005.md)، [RCR-007](../../rules/096/RCR-007.md)، [RCR-008](../../rules/096/RCR-008.md)، [RCR-009](../../rules/096/RCR-009.md)، [RCR-015](../../rules/096/RCR-015.md)، [RCR-016](../../rules/096/RCR-016.md)، [RCR-019](../../rules/096/RCR-019.md)، [RCR-023](../../rules/096/RCR-023.md)، [RCR-024](../../rules/096/RCR-024.md)
+[ساختار](../../project_structure/096/structure.md)

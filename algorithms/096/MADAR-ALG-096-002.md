@@ -1,0 +1,5 @@
+# MADAR-ALG-096-002 — Guarded Program Dispatch
+Lookup qualified program; check scope, conditions, versions, evidence, budget and capability. Unknown is not satisfied; resolve via 087 or use qualified fallback.
+توابع: [validate_program_guards](../../functions/096/MADAR-FN-096-005.md)، [match_qualified_program](../../functions/096/MADAR-FN-096-006.md)، [evaluate_preconditions](../../functions/096/MADAR-FN-096-007.md)، [bind_dynamic_evidence](../../functions/096/MADAR-FN-096-010.md)، [detect_guard_failure](../../functions/096/MADAR-FN-096-012.md)، [deoptimize_execution](../../functions/096/MADAR-FN-096-013.md)
+قوانین: [RCR-001](../../rules/096/RCR-001.md)، [RCR-002](../../rules/096/RCR-002.md)، [RCR-003](../../rules/096/RCR-003.md)، [RCR-004](../../rules/096/RCR-004.md)، [RCR-006](../../rules/096/RCR-006.md)، [RCR-007](../../rules/096/RCR-007.md)، [RCR-008](../../rules/096/RCR-008.md)، [RCR-009](../../rules/096/RCR-009.md)، [RCR-011](../../rules/096/RCR-011.md)، [RCR-012](../../rules/096/RCR-012.md)، [RCR-013](../../rules/096/RCR-013.md)، [RCR-019](../../rules/096/RCR-019.md)
+[ساختار](../../project_structure/096/structure.md)

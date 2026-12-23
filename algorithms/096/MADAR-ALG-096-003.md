@@ -1,0 +1,5 @@
+# MADAR-ALG-096-003 — Scientific Reasoning Program Composition
+Combine definition, comparison and cause/effect skills only after checking types, conditions, evidence and independent composite qualification.
+توابع: [validate_composition](../../functions/096/MADAR-FN-096-008.md)، [compose_reasoning_programs](../../functions/096/MADAR-FN-096-009.md)، [bind_dynamic_evidence](../../functions/096/MADAR-FN-096-010.md)، [evaluate_postconditions](../../functions/096/MADAR-FN-096-011.md)، [qualify_specialized_program](../../functions/096/MADAR-FN-096-015.md)
+قوانین: [RCR-001](../../rules/096/RCR-001.md)، [RCR-002](../../rules/096/RCR-002.md)، [RCR-005](../../rules/096/RCR-005.md)، [RCR-010](../../rules/096/RCR-010.md)، [RCR-015](../../rules/096/RCR-015.md)، [RCR-017](../../rules/096/RCR-017.md)، [RCR-020](../../rules/096/RCR-020.md)، [RCR-022](../../rules/096/RCR-022.md)، [RCR-024](../../rules/096/RCR-024.md)
+[ساختار](../../project_structure/096/structure.md)

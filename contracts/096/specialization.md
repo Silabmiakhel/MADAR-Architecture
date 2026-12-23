@@ -1,0 +1,4 @@
+# قرارداد
+GuardResult: Satisfied, Violated, Unknown. ProgramDecision: ExecuteQualified, ResolveMissingConditions, UseGeneralProgram, EscalateToMaster, InsufficientEvidence.
+ProgramSpecialization: program_id,program_version,guard_refs,capability_refs,dependency_refs,fallback_program. Shared types from madar-contracts.
+DNA: specialization_id,parent_program_id,program_version,static_operation_refs,dynamic_input_schema,precondition_refs,postcondition_refs,required_evidence_refs,capability_refs,dependency_fingerprint,supported_domains,supported_languages,fallback_program_id,qualification_status,evaluation_report_id,execution_count,guard_failure_count,deoptimization_count,policy_version.
