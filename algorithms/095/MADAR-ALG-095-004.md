@@ -1,0 +1,5 @@
+# MADAR-ALG-095-004 — Semantic Boundary Preservation
+Preserve complete definitions, scope, exceptions, original quotations, necessary premises, formulas and variable definitions, attributed views, determining conditions. Use headings/paragraphs/metadata first; model segmentation offline only if justified.
+توابع: [evaluate_semantic_boundary](../../functions/095/MADAR-FN-095-005.md)، [collect_required_spans](../../functions/095/MADAR-FN-095-007.md)، [validate_evidence_boundaries](../../functions/095/MADAR-FN-095-012.md)
+قوانین: [EGR-002](../../rules/095/EGR-002.md)، [EGR-003](../../rules/095/EGR-003.md)، [EGR-004](../../rules/095/EGR-004.md)، [EGR-005](../../rules/095/EGR-005.md)، [EGR-006](../../rules/095/EGR-006.md)، [EGR-009](../../rules/095/EGR-009.md)، [EGR-010](../../rules/095/EGR-010.md)، [EGR-012](../../rules/095/EGR-012.md)، [EGR-013](../../rules/095/EGR-013.md)، [EGR-017](../../rules/095/EGR-017.md)، [EGR-021](../../rules/095/EGR-021.md)
+[ساختار](../../project_structure/095/structure.md)

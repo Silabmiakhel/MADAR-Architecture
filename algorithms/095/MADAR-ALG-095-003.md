@@ -1,0 +1,5 @@
+# MADAR-ALG-095-003 — Evidence Span Coalescing
+Group by source, edition, snapshot and compatible access; validate offsets; sort by start; merge overlapping eligible spans; preserve original citation references; count actual tokens; validate. O(n log n), O(n) if sorted; O(n) worst-case space. Example [0,300),[200,450),[400,600): 750→600 units, 20% reduction, not measured tokens.
+توابع: [merge_evidence_spans](../../functions/095/MADAR-FN-095-008.md)، [calculate_context_tokens](../../functions/095/MADAR-FN-095-010.md)، [validate_evidence_boundaries](../../functions/095/MADAR-FN-095-012.md)
+قوانین: [EGR-002](../../rules/095/EGR-002.md)، [EGR-003](../../rules/095/EGR-003.md)، [EGR-004](../../rules/095/EGR-004.md)، [EGR-005](../../rules/095/EGR-005.md)، [EGR-006](../../rules/095/EGR-006.md)، [EGR-008](../../rules/095/EGR-008.md)، [EGR-009](../../rules/095/EGR-009.md)، [EGR-010](../../rules/095/EGR-010.md)، [EGR-012](../../rules/095/EGR-012.md)، [EGR-017](../../rules/095/EGR-017.md)، [EGR-019](../../rules/095/EGR-019.md)، [EGR-021](../../rules/095/EGR-021.md)
+[ساختار](../../project_structure/095/structure.md)

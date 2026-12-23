@@ -1,0 +1,5 @@
+# MADAR-ALG-095-002 — Parent-Child Evidence Retrieval
+Search existing semantic passages; resolve parent reference and necessary child/related spans; check scope and snapshot; expand only when required; preserve conditions/exceptions. Extend 001.
+توابع: [load_hierarchy_metadata](../../functions/095/MADAR-FN-095-002.md)، [resolve_parent_reference](../../functions/095/MADAR-FN-095-003.md)، [resolve_child_references](../../functions/095/MADAR-FN-095-004.md)، [expand_evidence_span](../../functions/095/MADAR-FN-095-006.md)، [collect_required_spans](../../functions/095/MADAR-FN-095-007.md)
+قوانین: [EGR-003](../../rules/095/EGR-003.md)، [EGR-004](../../rules/095/EGR-004.md)، [EGR-007](../../rules/095/EGR-007.md)، [EGR-010](../../rules/095/EGR-010.md)، [EGR-011](../../rules/095/EGR-011.md)، [EGR-013](../../rules/095/EGR-013.md)
+[ساختار](../../project_structure/095/structure.md)

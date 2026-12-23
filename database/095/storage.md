@@ -1,0 +1,2 @@
+# ذخیره‌سازی
+Immutable original text in existing storage; PostgreSQL metadata with versioned parent/child and byte-span references, page mapping, dependencies and access scope. Existing semantic passage index first; no separate index per level unless benchmark justifies. No independent database. Preserve original citation mappings after merge; atomic publication and invalidation.

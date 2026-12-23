@@ -1,0 +1,5 @@
+# MADAR-FN-095-012 — validate_evidence_boundaries
+اعتبار مرزها. قرارداد طراحی؛ امضای نهایی پس از تطبیق قرارداد موجود؛ بدون کد اجرایی.
+الگوریتم‌ها: [ALG-095-001](../../algorithms/095/MADAR-ALG-095-001.md)، [ALG-095-003](../../algorithms/095/MADAR-ALG-095-003.md)، [ALG-095-004](../../algorithms/095/MADAR-ALG-095-004.md)، [ALG-095-005](../../algorithms/095/MADAR-ALG-095-005.md)
+قوانین: [EGR-002](../../rules/095/EGR-002.md)، [EGR-003](../../rules/095/EGR-003.md)، [EGR-004](../../rules/095/EGR-004.md)، [EGR-005](../../rules/095/EGR-005.md)، [EGR-006](../../rules/095/EGR-006.md)، [EGR-009](../../rules/095/EGR-009.md)، [EGR-010](../../rules/095/EGR-010.md)، [EGR-012](../../rules/095/EGR-012.md)، [EGR-017](../../rules/095/EGR-017.md)، [EGR-021](../../rules/095/EGR-021.md)
+[قرارداد](../../contracts/095/granularity.md) | [ساختار](../../project_structure/095/structure.md)
